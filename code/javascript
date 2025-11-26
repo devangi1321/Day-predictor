@@ -1,0 +1,50 @@
+console.log("please click the day of the week.");
+console.log("monday 1");
+console.log("tuesday 2");
+console.log("wednesday 3");
+console.log("thursday 4");
+
+console.log("friday 5");
+
+console.log("saturday 6");
+console.log("sunday");
+number=prompt("enter number among 1 to 7 \n");
+console.log(number + "  is the number you selected");
+
+switch(number){
+    case '1':
+        console.log("the day is monday");
+        console.log("a start to new week");
+    break;
+    
+     case '2':
+        console.log("the day is tuesday");
+        
+    break;
+    
+     case '3':
+        console.log("the day is wednesday");
+        
+    break;
+    
+     case '4':
+        console.log("the day is thursday");
+      
+    break;
+    
+     case '5':
+        console.log("the day is friday");
+       
+    break;
+    
+     case '6':
+        console.log("the day is saturday");
+        console.log("yeah its weekend !");
+    break;
+    
+     case '7':
+        console.log("the day is sunday");
+        console.log("holiday!");
+    break;
+    
+}
